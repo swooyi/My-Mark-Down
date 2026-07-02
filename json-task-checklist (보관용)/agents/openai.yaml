@@ -1,0 +1,4 @@
+interface:
+  display_name: "JSON Task Checklist"
+  short_description: "Create and maintain JSON checklists for multi-step file edits."
+  default_prompt: "Create a JSON task checklist before starting this multi-step edit, then update checks as work completes."
