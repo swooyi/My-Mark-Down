@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF Text to LaTeX"
+  short_description: "PDF text to LaTeX Markdown"
+  default_prompt: "Use this skill to convert exam PDF text into LaTeX Markdown using the project math-format rules."

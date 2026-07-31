@@ -1,0 +1,4 @@
+interface:
+  display_name: "LaTeX to HWP Markdown"
+  short_description: "LaTeX to HWP-ready Markdown"
+  default_prompt: "Use this skill to convert LaTeX exam Markdown into HWP-ready Markdown using the project conversion rules."
